@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-app: #0F172A;
+  --bg-card: #FFFDF7;
+  --text-on-card: #0F172A;
+  --text-on-dark: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-ink: #0F172A;
+  --shadow-ink: #000000;
+  --glow-overlay: rgba(255, 255, 255, 0.04);
+
+  --casual-primary: #F59E0B;
+  --casual-surface: #FEF3C7;
+  --casual-glow: rgba(245, 158, 11, 0.15);
+
+  --catching-primary: #E11D48;
+  --catching-surface: #FFF1F2;
+  --catching-glow: rgba(225, 29, 72, 0.15);
+
+  --exposed-primary: #9333EA;
+  --exposed-surface: #F3E8FF;
+  --exposed-glow: rgba(147, 51, 234, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-app);
+  color: var(--text-on-dark);
+  font-family: 'Nunito', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus ring styles */
+:focus-visible {
+  outline: 2px solid var(--text-on-dark);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Emoji float keyframes */
+@keyframes emojiFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes emojiFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(0px); }
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local dev
+.DS_Store
+*.local
+
+# Playwright artifacts
+.playwright-mcp/
+landing-check.png
+landing-page.png
+card-animated.png
+phase5-check.png
+last-question.png
+last-q-fixed.png
+exhausted-card.png
+after-reshuffle.png
+catching-feelings.png
+mobile-landing.png
+mobile-card.png
+
+# Editor
+.vscode/
+*.swp
